@@ -1,0 +1,102 @@
+# Adaptive-AI Smart Classroom Monitoring System
+
+An AI-powered classroom monitoring system that uses **Computer Vision** and **Deep Learning** to track student attentiveness during lectures.
+
+The system identifies students using **face recognition**, detects **mobile phone usage**, and generates **real-time alerts** when a student becomes inattentive. It also stores behaviour history so teachers can review student engagement later.
+
+---
+
+## Features
+
+* Face recognition for identifying students
+* YOLOv8 mobile phone detection
+* Inattentive student detection
+* Real-time alert banners and notifications
+* Student behaviour history logging
+* Attention score calculation
+* Live classroom monitoring dashboard
+
+---
+
+## Technologies Used
+
+* Python
+* OpenCV
+* YOLOv8 (Ultralytics)
+* Flask
+* Face Recognition Library
+* NumPy
+
+---
+
+## System Demo
+
+### Face Recognition
+
+![Face Recognition](screenshots/face_recognition.png)
+
+### Mobile Phone Detection
+
+![Mobile Detection](screenshots/mobile_detection.png)
+
+### Alert Notification
+
+![Notification](screenshots/notification_alert.png)
+
+---
+
+## Project Structure
+
+```
+Smart-Classroom-Monitoring/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── students/
+├── student_logs/
+│
+├── templates/
+│     └── index.html
+│
+└── screenshots/
+      ├── face_recognition.png
+      ├── mobile_detection.png
+      └── notification_alert.png
+```
+
+---
+
+## How to Run
+
+### 1. Install required libraries
+
+```
+pip install -r requirements.txt
+```
+
+### 2. Run the application
+
+```
+python app.py
+```
+
+### 3. Open the browser
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## Note
+
+Student images are **not included in this repository** due to privacy reasons.
+
+To run the system:
+
+1. Create a folder named **students**
+2. Add your own face images inside the folder
+
+The system will automatically load and recognize them during monitoring.
